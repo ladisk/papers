@@ -20,7 +20,7 @@ This directory contains the complete processing pipeline and the numerical-valid
 
 ## Measurement data
 
-The measurement recordings (roving-hammer IR campaign and the base-excitation recording, ~3 GB) are too large to distribute here. A public deposit is in preparation; until it is available the recordings can be obtained from the authors.
+The measurement recordings (roving-hammer IR campaign and the base-excitation recording) are too large to distribute here. They are published on Zenodo (CC BY 4.0): https://doi.org/10.5281/zenodo.23233410
 
 The notebooks read the recordings' folder structure directly. `DATA_ROOT` is the only path that has to be adapted — set it in the configuration cell near the top of each notebook, or supply it through the `THERMO_DATA_ROOT` environment variable. Everything else is resolved relative to the repository.
 
